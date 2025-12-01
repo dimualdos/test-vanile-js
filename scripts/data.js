@@ -1,0 +1,92 @@
+const PRODUCTS_DATA = [
+  {
+    id: 1,
+    title: "The Ultimate Google Ads Training Course",
+    category: "marketing",
+    price: "$100",
+    image: "images/eight.jpg",
+    by: "by Jerome Bell",
+  },
+  {
+    id: 2,
+    title: "Product Management Fundamentals",
+    category: "management",
+    price: "$480",
+    image: "images/tree.jpg",
+    by: "by Marvin McKinney",
+  },
+  {
+    id: 3,
+    title: "HR  Management and Analytics",
+    category: "HR & Recruiting",
+    price: "$200",
+    image: "images/five.jpg",
+    by: "by Leslie Alexander Li",
+  },
+  {
+    id: 4,
+    title: "Brand Management & PR Communications",
+    category: "marketing",
+    price: "$530",
+    image: "images/seven.jpg",
+    by: "by Kristin Watson",
+  },
+  {
+    id: 5,
+    title: "Graphic Design Basic",
+    category: "design",
+    price: "$500",
+    image: "images/two.jpg",
+    by: "by Guy Hawkins",
+  },
+  {
+    id: 6,
+    title: "Business Development Management",
+    category: "management",
+    price: "$400",
+    image: "images/eight.jpg",
+    by: "by Dianne Russell",
+  },
+  {
+    id: 7,
+    title: "Highload Software Architecture",
+    category: "development",
+    price: "$600",
+    image: "images/four.jpg",
+    by: "by Brooklyn Simmons",
+  },
+  {
+    id: 8,
+    title: "Human Resources – Selection and Recruitment",
+    category: "HR & Recruiting",
+    price: "$150",
+    image: "images/six.jpg",
+    by: "by Kathryn Murphy",
+  },
+  {
+    id: 9,
+    title: "User Experience. Human-centered Design",
+    category: "design",
+    price: "$240",
+    image: "images/nine.jpg",
+    by: "by Cody Fisher",
+  },
+];
+
+const CATEGORIES = {
+  all: "All",
+  marketing: "Marketing",
+  management: "Management",
+  hr: "HR & Recruiting",
+  design: "Design",
+  development: "Development",
+};
+
+const CATEGORY_COLORS = {
+  marketing: "#03CEA4",
+  design: "#F52F6E",
+  management: "#5A87FC",
+  development: "#7772F1",
+  hr: "#F89828",
+  "HR & Recruiting": "#F89828",
+};

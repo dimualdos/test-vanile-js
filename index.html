@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body class="page">
+    <div class="page__container">
+      <header class="header">
+        <h6 style="text-transform: uppercase; padding-bottom: 8px">
+          Enjoy your studying!
+        </h6>
+        <h1 class="header__title">Our online courses</h1>
+      </header>
+
+      <main class="main">
+        <section class="filters">
+          <div class="categories">
+            <button
+              class="categories__item categories__item_active"
+              data-category="all"
+            >
+              All
+            </button>
+          </div>
+          <div class="search">
+            <input
+              type="text"
+              class="search__input"
+              placeholder="Search course..."
+              id="searchInput"
+            />
+          </div>
+        </section>
+
+        <section class="catalog">
+          <div class="cards" id="cardsContainer">
+            <!-- Карточки будут добавлены через JS -->
+          </div>
+          <div class="load__more">
+            <img src="images/сonvert.svg" alt="load more" />
+            <p>load more</p>
+          </div>
+        </section>
+        <div class="round__yellow">
+          <div class="round__yellow__sub_item">
+            <div class="round__yellow__sub_item_child"></div>
+          </div>
+          <div class="round__yellow__sub_item">
+            <div class="round__yellow__sub_item_child"></div>
+          </div>
+          <div class="round__yellow__sub_item">
+            <div class="round__yellow__sub_item_child"></div>
+          </div>
+        </div>
+      </main>
+      <div class="many__dots_div"></div>
+      <img src="images/shapes.png" alt="shapes" class="shapes_img" />
+    </div>
+
+    <script src="scripts/data.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/dots.js"></script>
+  </body>
+</html>
